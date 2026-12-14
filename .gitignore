@@ -1,0 +1,13 @@
+.env
+.venv/
+jobs/
+.DS_Store
+__pycache__/
+*.pyc
+*.rtf
+!jobs_summary/
+!jobs_summary/**/
+
+# Environment and secret files
+.env*
+!.env.example
